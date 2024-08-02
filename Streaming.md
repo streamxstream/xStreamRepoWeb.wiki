@@ -12,7 +12,7 @@ Der Europäische Gerichtshof hat ein Urteil gefällt:
 
 Hier ist ein Video von Rechtsanwalt Christian Solmecke, der über das Thema rechtlich aufklärt: Stand 26.April 2017
 
-EuGH: Streaming| Rechtsanwalt Christian Solmecke  
+## EuGH: Rechtsanwalt Christian Solmecke  
 
 [![Neues Video](https://img.youtube.com/vi/uzOA09gomn0/0.jpg)](https://www.youtube.com/watch?v=uzOA09gomn0)
 
