@@ -1,4 +1,4 @@
-### Willkommen in unserer xStream Wiki!
+# Willkommen in unserer xStream Wiki!
 
 ![xStream logo](https://raw.githubusercontent.com/streamxstream/xStreamRepoWeb/gh-pages/config/plugin.png)
 
