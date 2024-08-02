@@ -1,1 +1,0 @@
-© 2022 xStream @Anis3 and Ron801 | current developers @Heptamer and DWH | Design by DWH 
