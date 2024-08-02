@@ -4,3 +4,8 @@
 
 xStream ist ein Video-Addon für Kodi. xStream dient als Suchmaschine für Filme und Serien auf verschiedenen Webseiten. xStream verfügt über eine intuitive und optisch ansprechende Benutzeroberfläche, wobei man direkt in den einzelnen Sitplugins der Webseiten nach Streams suchen kann, oder alle Webseiten gemeinsam durchsucht.
 
+
+Unsere Wiki befindet sich gerade im Aufbau.
+Nutzt solange unsere FaQ.
+[https://github.com/streamxstream/xStream-FAQ/blob/master/xStream_Anleitung_FAQ.md](Link zur FaQ)
+
