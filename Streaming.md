@@ -14,6 +14,6 @@ Hier ist ein Video von Rechtsanwalt Christian Solmecke, der über das Thema rech
 
 EuGH: Streaming| Rechtsanwalt Christian Solmecke  
 
-[Link](https://www.youtube.com/watch?v=uzOA09gomn0&feature=youtu.be)
+[![Neues Video](https://img.youtube.com/vi/uzOA09gomn0/0.jpg)](https://www.youtube.com/watch?v=uzOA09gomn0)
 
-[Link](https://youtu.be/CinQ_K7ndoM)
+[![Neues Video](https://img.youtube.com/vi/CinQ_K7ndoM/0.jpg)](https://www.youtube.com/watch?v=CinQ_K7ndoM)
