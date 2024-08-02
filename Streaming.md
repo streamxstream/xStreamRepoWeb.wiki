@@ -2,8 +2,6 @@
 
 Rechtliche Konsequenzen bei der Nutzung von xStream.
 
-***
-
 Der Europäische Gerichtshof hat ein Urteil gefällt:
 
 Der Nutzer muss sich in Anbetracht des neuen EuGH-Urteils stets über das zur Nutzung vorgesehene Angebot (Portal, Webseite) informieren. Der Nutzer muss prüfen, ob das Angebot rechtswidrig ist oder sein könnte.
