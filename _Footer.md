@@ -1,1 +1,1 @@
-© 2022 xStream @Anis3 and Ron801 | current developers @Heptamer and DWH | Design by DWH
+© 2010 xStream @Anis3 and Ron801 | current developers @Heptamer and DWH | Design by DWH
